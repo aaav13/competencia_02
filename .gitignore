@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+datos/
+db/
+modelos/
+output/
+dashboards/
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.tar.gz
+*.zip
+.DS_Store
